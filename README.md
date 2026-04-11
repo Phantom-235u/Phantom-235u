@@ -26,12 +26,14 @@ I am a **Full-Stack Developer (MERN)** with a deep and growing interest in **Bac
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Phantom-235u&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phantom-235u&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Phantom-235u&theme=tokyonight" alt="Profile Details" width="100%" />
 </p>
 
 ---
