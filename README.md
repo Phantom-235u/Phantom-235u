@@ -7,11 +7,27 @@
 ---
 
 ### 🚀 About Me
-I am a **Full-Stack Developer (MERN)** with a deep and growing interest in **Backend Engineering**. I enjoy building the "brains" of applications—designing robust APIs, managing databases, and optimizing server-side logic.
+I am a **Full-Stack Developer (MERN)** with a deep and growing interest in **Backend Engineering**. I enjoy building the "brains" of applications: designing robust APIs, managing databases, and optimizing server-side logic.
 
 - 🏗️ Currently focusing on **Backend Architectures** and **System Optimization**.
 - 📱 Developing and automating workflows within the **Termux** environment.
 - 🐍 Expanding my logic skills with **Python** and **C++** for performance-heavy tasks.
+
+---
+
+### 📂 Featured Projects
+
+| Project | Description | Tech |
+| :--- | :--- | :--- |
+| [**SimplyExim-SaaS**](https://github.com/Phantom-235u/SimplyExim-SaaS) | FEMA compliance SaaS for Indian exporters: deadline tracking, audit reports and risk monitoring | JavaScript |
+| [**Realtime-polling-app**](https://github.com/Phantom-235u/Realtime-polling-app) | Real-time polling application | JavaScript |
+| [**Mern-Ai**](https://github.com/Phantom-235u/Mern-Ai) | MERN project exploring AI | JavaScript |
+| [**Side-projects**](https://github.com/Phantom-235u/Side-projects) | Collection of smaller experiments | Python |
+| [**py-project**](https://github.com/Phantom-235u/py-project) | Python practice project | Python |
+
+<p align="center">
+  <a href="https://github.com/Phantom-235u?tab=repositories"><b>View all repositories →</b></a>
+</p>
 
 ---
 
@@ -29,7 +45,7 @@ I am a **Full-Stack Developer (MERN)** with a deep and growing interest in **Bac
 ### 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Phantom-235u&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Phantom-235u&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="center">
